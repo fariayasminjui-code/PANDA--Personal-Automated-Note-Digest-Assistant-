@@ -34,7 +34,7 @@ Role-Based Access Control
 
 # 🛠️ Technologies Used
 
-*Technology	Purpose*
+**Technology	Purpose**
 
 HTML	Frontend Structure
 CSS	User Interface Design
