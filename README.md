@@ -1,165 +1,59 @@
-# 🐼 PANDA – Personal Automated Note Digest Assistant
+<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
 
-PANDA is a web-based Personal Note Management and Automatic Text Summarization System. It helps users create, manage, store, and generate summaries of their personal notes.
+<p align="center">
+<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
+<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
+<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
+<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
+</p>
 
-The system uses Laravel as the backend framework, MySQL as the database, and Python for extractive text summarization.
+## About Laravel
 
-# 🎯 Project Objectives
+Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
 
-Provide a secure user registration and login system.
-Allow users to create, view, edit, and delete personal notes.
-Automatically generate summaries from note content.
-Maintain summary history.
-Record login activities.
-Provide an administrative dashboard for monitoring system information.
+- [Simple, fast routing engine](https://laravel.com/docs/routing).
+- [Powerful dependency injection container](https://laravel.com/docs/container).
+- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
+- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
+- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
+- [Robust background job processing](https://laravel.com/docs/queues).
+- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
 
-# ✨ Main Features
+Laravel is accessible, powerful, and provides tools required for large, robust applications.
 
-User Features
-User Registration and Login
-Secure Authentication
-Create, Read, Update, and Delete Notes (CRUD)
-Automatic Text Summarization
-Summary History
-Personal Note Management
-Admin Features
-Admin Login and Authentication
-Admin Dashboard
-View Total Registered Users
-View Total Notes
-View Total Generated Summaries
-Monitor Login Activities
-View User Information
-Role-Based Access Control
+## Learning Laravel
 
-# 🛠️ Technologies Used
+Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework. You can also check out [Laravel Learn](https://laravel.com/learn), where you will be guided through building a modern Laravel application.
 
-**Technology	Purpose**
+If you don't feel like reading, [Laracasts](https://laracasts.com) can help. Laracasts contains thousands of video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
 
-HTML	Frontend Structure
-CSS	User Interface Design
-JavaScript	Frontend Interaction
-PHP	Backend Programming
-Laravel	Backend Framework
-Python 3	Text Summarization
-MySQL	Database Management
-XAMPP	Local Development Server
-phpMyAdmin	Database Management
-Composer	PHP Dependency Management
-Visual Studio Code	Code Editor
+## Laravel Sponsors
 
-# 🗄️ Database Structure
+We would like to extend our thanks to the following sponsors for funding Laravel development. If you are interested in becoming a sponsor, please visit the [Laravel Partners program](https://partners.laravel.com).
 
-**Database Name: panda_db**
+### Premium Partners
 
-**PANDA contains four main application tables:**
+- **[Vehikl](https://vehikl.com)**
+- **[Tighten Co.](https://tighten.co)**
+- **[Kirschbaum Development Group](https://kirschbaumdevelopment.com)**
+- **[64 Robots](https://64robots.com)**
+- **[Curotec](https://www.curotec.com/services/technologies/laravel)**
+- **[DevSquad](https://devsquad.com/hire-laravel-developers)**
+- **[Redberry](https://redberry.international/laravel-development)**
+- **[Active Logic](https://activelogic.com)**
 
-Table Name	Description
-users	Stores user and admin information
-notes	Stores personal notes
-summaries	Stores generated summaries
-login_logs	Stores login activity records
-Database Relationships
-USERS → NOTES (One-to-Many)
-NOTES → SUMMARIES (One-to-Many)
-USERS → LOGIN_LOGS (One-to-Many)
+## Contributing
 
-# ⚙️ Installation and Setup
-Requirements
-Windows / Linux
-XAMPP
-PHP 8.2 or compatible version
-Composer
-Python 3
-MySQL
+Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
 
-**Step 1: Clone the Repository**
+## Code of Conduct
 
-git clone https://github.com/YOUR-USERNAME/PANDA.git
+In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
 
-**Step 2: Open the Project Folder**
+## Security Vulnerabilities
 
-cd PANDA
+If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
 
-**Step 3: Install PHP Dependencies**
+## License
 
-composer install
-
-**Step 4: Configure Environment**
-
-Copy .env.example to .env.
-
-**Configure the database connection:**
-
-DB_CONNECTION=mysql
-DB_HOST=127.0.0.1
-DB_PORT=3306
-DB_DATABASE=panda_db
-DB_USERNAME=root
-DB_PASSWORD=
-
-Update the values according to your local MySQL configuration.
-
-**Step 5: Generate Application Key**
-
-php artisan key:generate
-
-**Step 6: Create Database**
-
-Start Apache and MySQL from XAMPP.
-Open phpMyAdmin.
-Create a database named panda_db.
-
-**Step 7: Run Database Migrations**
-
-php artisan migrate
-
-**Step 8: Configure Python**
-
-Install Python 3 and ensure the Python executable is available.
-
-**Check the Python installation:**
-
-python --version
-Verify the Python summarization script and its configuration according to the project source code.
-
-**Step 9: Run the Application**
-php artisan serve
-
-**Open the application in your browser:**
-
-http://127.0.0.1:8000
-
-# 🔐 Security Features
-
-Password Hashing
-Authentication and Authorization
-Role-Based Access Control
-CSRF Protection
-Input Validation
-Login Throttling
-Admin Middleware
-User-Specific Note Access
-
-# 🧠 Summarization Method
-
-PANDA uses a Python-based extractive text summarization approach to generate summaries from user-provided notes.
-
-The summarization process does not require an external AI API or paid LLM service.
-
-# 🚀 Future Improvements
-
-PDF Note Upload
-Multilingual Summarization
-Advanced Search
-Summary Export
-Improved User Interface
-Cloud Deployment
-
-# 📌 Note
-
-This project is developed for academic purposes as part of the CSE 202 course.
-
-# 📄 License
-
-This project is intended for academic and educational purposes.
+The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
