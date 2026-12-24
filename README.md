@@ -1,10 +1,10 @@
-# PANDA – Personal Automated Note Digest Assistant 
+# 🐼 PANDA – Personal Automated Note Digest Assistant
 
 PANDA is a web-based Personal Note Management and Automatic Text Summarization System. It helps users create, manage, store, and generate summaries of their personal notes.
 
 The system uses Laravel as the backend framework, MySQL as the database, and Python for extractive text summarization.
 
-🎯 **Project Objectives**
+# 🎯 Project Objectives
 
 Provide a secure user registration and login system.
 Allow users to create, view, edit, and delete personal notes.
@@ -13,7 +13,7 @@ Maintain summary history.
 Record login activities.
 Provide an administrative dashboard for monitoring system information.
 
-✨ **Main Features**
+# ✨ Main Features
 
 User Features
 User Registration and Login
@@ -32,7 +32,7 @@ Monitor Login Activities
 View User Information
 Role-Based Access Control
 
-🛠️ **Technologies Used**
+# 🛠️ Technologies Used
 
 *Technology	Purpose*
 
@@ -48,9 +48,9 @@ phpMyAdmin	Database Management
 Composer	PHP Dependency Management
 Visual Studio Code	Code Editor
 
-🗄️ **Database Structure**
+# 🗄️ Database Structure
 
-*Database Name: panda_db*
+**Database Name: panda_db**
 
 **PANDA contains four main application tables:**
 
@@ -64,7 +64,7 @@ USERS → NOTES (One-to-Many)
 NOTES → SUMMARIES (One-to-Many)
 USERS → LOGIN_LOGS (One-to-Many)
 
-⚙️ **Installation and Setup**
+# ⚙️ Installation and Setup
 Requirements
 Windows / Linux
 XAMPP
@@ -130,7 +130,7 @@ php artisan serve
 
 http://127.0.0.1:8000
 
-🔐 **Security Features**
+# 🔐 Security Features
 
 Password Hashing
 Authentication and Authorization
@@ -141,13 +141,13 @@ Login Throttling
 Admin Middleware
 User-Specific Note Access
 
-🧠 **Summarization Method**
+# 🧠 Summarization Method
 
 PANDA uses a Python-based extractive text summarization approach to generate summaries from user-provided notes.
 
 The summarization process does not require an external AI API or paid LLM service.
 
-🚀 **Future Improvements**
+# 🚀 Future Improvements
 
 PDF Note Upload
 Multilingual Summarization
@@ -156,10 +156,10 @@ Summary Export
 Improved User Interface
 Cloud Deployment
 
-📌 **Note**
+# 📌 Note
 
 This project is developed for academic purposes as part of the CSE 202 course.
 
-📄 **License**
+# 📄 License
 
 This project is intended for academic and educational purposes.
